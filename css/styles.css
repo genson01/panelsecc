@@ -166,7 +166,15 @@ form .btn{justify-content:center}
 .dato svg{width:26px;height:26px;stroke:var(--aqua);flex:none;margin-top:2px}
 .dato b{display:block}
 .dato a{color:#fff}
-.mapa{border-radius:var(--radio);height:170px;display:grid;place-items:center;text-decoration:none;font-weight:600;background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.4)}.mapa:hover{background:rgba(255,255,255,.18)}
+/* Mapa: imagen de la zona con difuminado negro de la mitad hacia abajo */
+.mapa{position:relative;display:block;height:230px;border-radius:var(--radio);overflow:hidden;text-decoration:none;color:#fff;
+  background:linear-gradient(to bottom,rgba(0,0,0,0) 45%,rgba(0,0,0,.85) 100%),url(../assets/images/mapa_balcarce.jpg) center 40%/cover;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .2s}
+.mapa:hover{transform:translateY(-2px)}
+.mapa__pin{position:absolute;left:50%;top:40%;width:34px;height:44px;transform:translate(-50%,-100%);fill:var(--turquesa);filter:drop-shadow(0 4px 6px rgba(0,0,0,.35))}
+.mapa__txt{position:absolute;left:20px;right:20px;bottom:18px;font-weight:600;font-size:17px}
+.mapa:hover .mapa__txt{text-decoration:underline}
+.mapa__credito{position:absolute;right:8px;top:6px;font-size:11px;color:#333;background:rgba(255,255,255,.75);padding:1px 6px;border-radius:4px}
 @media(max-width:820px){.contacto .grid{grid-template-columns:1fr}form{grid-template-columns:1fr}}
 
 footer{background:#001f27;color:#8fb5ba;font-size:14px;padding:30px 0}
