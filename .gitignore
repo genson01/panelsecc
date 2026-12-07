@@ -1,0 +1,5 @@
+# Herramientas e informes de búsqueda de clientes: datos privados, no son parte de la web
+_leads/
+
+# Sistema
+.DS_Store
