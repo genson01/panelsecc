@@ -42,3 +42,27 @@ const lb = document.getElementById('lightbox'), lbImg = lb.querySelector('img');
 document.querySelectorAll('#galeria button').forEach(b => b.addEventListener('click', () => { const i = b.querySelector('img'); lbImg.src = i.src; lbImg.alt = i.alt; lb.classList.add('on'); }));
 lb.addEventListener('click', () => lb.classList.remove('on'));
 document.addEventListener('keydown', e => e.key === 'Escape' && lb.classList.remove('on'));
+
+// Slider de fotos del local
+{
+  const pista = document.getElementById('slider-pista');
+  const fotos = [...pista.children];
+  const puntos = document.querySelector('.slider__puntos');
+  let actual = 0;
+  const ir = i => { i = (i + fotos.length) % fotos.length; pista.scrollTo({ left: fotos[i].offsetLeft, behavior: 'smooth' }); };
+  fotos.forEach((f, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('aria-label', 'Foto ' + (i + 1));
+    b.addEventListener('click', () => ir(i));
+    puntos.appendChild(b);
+  });
+  const marcar = () => {
+    actual = Math.round(pista.scrollLeft / pista.clientWidth);
+    [...puntos.children].forEach((b, i) => b.setAttribute('aria-selected', i === actual));
+  };
+  pista.addEventListener('scroll', () => requestAnimationFrame(marcar));
+  document.querySelector('.slider__btn--prev').addEventListener('click', () => ir(actual - 1));
+  document.querySelector('.slider__btn--next').addEventListener('click', () => ir(actual + 1));
+  pista.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') ir(actual - 1); if (e.key === 'ArrowRight') ir(actual + 1); });
+  marcar();
+}

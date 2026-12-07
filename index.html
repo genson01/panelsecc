@@ -133,7 +133,18 @@
 
 <section class="nos">
   <div class="wrap grid">
-    <img src="assets/images/showroom.jpg" alt="Showroom de Panelsecc con muestras de placas" loading="lazy">
+    <!-- Slider de fotos del local -->
+    <div class="slider" aria-roledescription="carrusel" aria-label="Fotos del local">
+      <div class="slider__pista" id="slider-pista" tabindex="0">
+        <figure class="slider__foto"><img src="assets/images/local_fachada.jpg" alt="Fachada del local de Panelsecc en Balcarce, con la columna turquesa y la vidriera con placas" loading="lazy"><figcaption>Nuestro local en calle 13 n°635</figcaption></figure>
+        <figure class="slider__foto"><img src="assets/images/local_frente.jpg" alt="Frente del local con los carteles de revestimientos antihumedad e instalación limpia y rápida" loading="lazy"><figcaption>La vidriera, sobre calle 13</figcaption></figure>
+        <figure class="slider__foto"><img src="assets/images/local_piedras.jpg" alt="Muestras de revestimientos símil piedra colgadas en la pared del local" loading="lazy"><figcaption>Muestras de símil piedra</figcaption></figure>
+        <figure class="slider__foto"><img src="assets/images/local_autoadhesivas.jpg" alt="Placas autoadhesivas en blanco, gris, negro y símil mármol en exhibición" loading="lazy" style="object-position:center 35%"><figcaption>Placas autoadhesivas en exhibición</figcaption></figure>
+      </div>
+      <button class="slider__btn slider__btn--prev" type="button" aria-label="Foto anterior">‹</button>
+      <button class="slider__btn slider__btn--next" type="button" aria-label="Foto siguiente">›</button>
+      <div class="slider__puntos" role="tablist" aria-label="Elegir foto"></div>
+    </div>
     <div>
       <div class="kicker">Nosotros</div>
       <h2>Experiencia y local propio en <span>Balcarce</span></h2>

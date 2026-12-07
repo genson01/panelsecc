@@ -11,6 +11,7 @@ Estado: **maqueta en desarrollo**. Los textos marcados como "pendiente" se compl
 - **Comparador antes/después:** se desliza con el mouse, con el dedo o con las flechas del teclado.
 - **Consultas por WhatsApp:** cada producto abre el chat con su propio mensaje, y el formulario de presupuesto arma el mensaje con nombre, ciudad, ambiente, producto y medidas.
 - **Galería de trabajos con lightbox.**
+- **Slider con fotos del local** en Nosotros: flechas, puntos, deslizar con el dedo o flechas del teclado.
 - **Menú hamburguesa** en celulares: se cierra al tocar un link, con Escape o al agrandar la ventana.
 - **Botón de WhatsApp flotante** y diseño responsive.
 
