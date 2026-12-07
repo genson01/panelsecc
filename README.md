@@ -2,6 +2,8 @@
 
 Landing page para Panelsecc, un comercio de placas antihumedad y revestimientos de Balcarce, Buenos Aires. Muestra los productos, los trabajos realizados y cómo trabajan, y lleva todas las consultas a **WhatsApp** con el mensaje ya escrito.
 
+**Sitio en vivo: [genson01.github.io/panelsecc](https://genson01.github.io/panelsecc/)**
+
 Estado: **maqueta en desarrollo**. Los textos marcados como "pendiente" se completan con las respuestas del formulario del cliente.
 
 ## Funcionalidades
